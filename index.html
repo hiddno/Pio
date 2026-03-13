@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Bulan: Sun & Moon Edition ✨</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-night">
+
+    <div class="theme-toggle" onclick="toggleTheme()" title="Ganti Tema">
+        <i id="theme-icon" class="fas fa-moon"></i>
+    </div>
+
+    <div class="video-container">
+        <iframe src="https://www.youtube.com/embed/pS-6Gv9S_P4?autoplay=1&mute=1&controls=0&loop=1&playlist=pS-6Gv9S_P4" frameborder="0"></iframe>
+        <div class="video-overlay"></div>
+    </div>
+
+    <canvas id="particleCanvas"></canvas>
+
+    <div id="pin-screen" class="pin-overlay">
+        <div class="pin-box">
+            <div class="fingerprint-scan">
+                <i class="fas fa-fingerprint scanner-icon"></i>
+                <div class="scan-line"></div>
+            </div>
+            <h2 class="pio-name">Bulan's Sanctuary</h2>
+            <p>Verification Required</p>
+            
+            <div class="pin-inputs-container">
+                <input type="number" class="pin-field" maxlength="1" inputmode="numeric" pattern="[0-9]*">
+                <input type="number" class="pin-field" maxlength="1" inputmode="numeric" pattern="[0-9]*">
+                <input type="number" class="pin-field" maxlength="1" inputmode="numeric" pattern="[0-9]*">
+                <input type="number" class="pin-field" maxlength="1" inputmode="numeric" pattern="[0-9]*">
+            </div>
+            <p id="pin-error" class="error-msg"></p>
+            <button class="btn-unlock" onclick="checkPin()">Identify ✨</button>
+        </div>
+    </div>
+
+    <div class="main-wrapper" id="main-content">
+        <div class="card-3d" id="card">
+            <div class="glass-inner">
+                <div class="celestial-icon">
+                    <i id="main-icon" class="fas fa-moon"></i>
+                </div>
+                <h1 class="title">For My Bulan</h1>
+                
+                <div class="counter-box">
+                    <p id="counter-label">Time since 16 Feb 2026:</p>
+                    <div id="timer">00d 00h 00m 00s</div>
+                </div>
+
+                <div class="carousel-outer">
+                    <div class="carousel-slide" id="carousel">
+                        <img src="https://cdn.discordapp.com/attachments/1475417714007740560/1481883632636526784/d6e6ae0cf7472bbca3ac5df159e147df_0.jpg?ex=69b597ee&is=69b4466e&hm=cd35f7f4c8912b081fe68cf2f1ad4ab1a65bc27f8ab04b3de71c8f94a2444d29" alt="Bulan 1">
+                        <img src="https://cdn.discordapp.com/attachments/1475417714007740560/1481647416775151647/42e0e41c1e5db9fe2b543de15dd43499_0.jpg?ex=69b564af&is=69b4132f&hm=a4c08d64402625f36d9736932c37fdf428bcc5338f538cf9c2f6807dc413f7f2" alt="Bulan 2">
+                        <img src="https://cdn.discordapp.com/attachments/1475417714007740560/1481669479019708437/IMG_20260312_220212.jpg?ex=69b5793b&is=69b427bb&hm=0115be18c1ad83988ed0e07554df46d21cfc9b54f6fc744e720b2791f4765ec8" alt="Bulan 3">
+                    </div>
+                </div>
+                <div class="nav-dots">
+                    <span class="dot active" onclick="jumpSlide(0)"></span>
+                    <span class="dot" onclick="jumpSlide(1)"></span>
+                    <span class="dot" onclick="jumpSlide(2)"></span>
+                </div>
+
+                <div id="typing-text" class="typing-box"></div>
+                
+                <button class="btn-primary" onclick="showSurprise()">Send Magic ❤️</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
